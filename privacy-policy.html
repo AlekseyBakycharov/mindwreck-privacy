@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — MindWreck Quiz</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f14;
+      color: #d0d0e0;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 {
+      font-size: 2rem;
+      color: #a78bfa;
+      margin-bottom: 6px;
+    }
+    .subtitle { color: #6b7280; font-size: 0.9rem; margin-bottom: 40px; }
+    h2 {
+      font-size: 1.15rem;
+      color: #c4b5fd;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #2a2a3a;
+    }
+    p { margin-bottom: 12px; }
+    ul { padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    a { color: #a78bfa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: #1e1e2e;
+      border: 1px solid #3a3a5a;
+      border-radius: 8px;
+      padding: 12px 18px;
+      margin: 12px 0;
+      font-size: 0.9rem;
+      color: #9ca3af;
+    }
+    .badge strong { color: #d0d0e0; }
+    footer { margin-top: 60px; color: #4b5563; font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Политика конфиденциальности</h1>
+    <p class="subtitle">MindWreck Quiz · Последнее обновление: 17 мая 2025 г.</p>
+
+    <p>
+      Настоящая политика конфиденциальности описывает, какие данные собирает приложение
+      <strong>MindWreck Quiz</strong> («приложение»), как они используются и хранятся.
+      Используя приложение, вы соглашаетесь с условиями данной политики.
+    </p>
+
+    <h2>1. Какие данные мы собираем</h2>
+    <p>Приложение может собирать следующие данные:</p>
+    <ul>
+      <li><strong>Никнейм (отображаемое имя)</strong> — вводится пользователем вручную и отображается в таблице лидеров.</li>
+      <li><strong>Игровая статистика</strong> — количество сыгранных игр, правильных ответов, рекорды. Хранится локально на устройстве.</li>
+      <li><strong>Результаты квизов</strong> — счёт, категория, уровень сложности. Отправляются в таблицу лидеров.</li>
+      <li><strong>Данные Google-аккаунта</strong> — имя и email, <em>только если вы явно войдёте через Google</em>. Фото профиля не сохраняется на серверах.</li>
+      <li><strong>Анонимный идентификатор Firebase</strong> — создаётся автоматически при первом запуске для привязки результатов.</li>
+    </ul>
+
+    <h2>2. Как мы используем данные</h2>
+    <ul>
+      <li>Отображение вашего никнейма и счёта в глобальной таблице лидеров.</li>
+      <li>Сохранение вашей статистики между сессиями.</li>
+      <li>Идентификация вашего аккаунта при использовании Google Sign-In.</li>
+    </ul>
+    <p>Мы <strong>не продаём</strong> ваши данные третьим лицам и <strong>не используем</strong> их в рекламных целях.</p>
+
+    <h2>3. Хранение данных</h2>
+    <ul>
+      <li><strong>На устройстве</strong> — статистика, аватар, никнейм хранятся в SharedPreferences вашего устройства.</li>
+      <li><strong>Firebase / Google Cloud</strong> — данные таблицы лидеров (никнейм, счёт, категория) хранятся в Firestore. Серверы расположены в Google Cloud.</li>
+      <li><strong>Firebase Authentication</strong> — управляет анонимными и Google-сессиями. Данные обрабатываются согласно
+        <a href="https://firebase.google.com/support/privacy" target="_blank">политике конфиденциальности Firebase</a>.</li>
+    </ul>
+
+    <h2>4. Сторонние сервисы</h2>
+    <p>Приложение использует следующие сторонние сервисы:</p>
+    <ul>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Authentication</a> (Google LLC) — аутентификация.</li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank">Cloud Firestore</a> (Google LLC) — хранение таблицы лидеров.</li>
+      <li><a href="https://developers.google.com/identity/privacy" target="_blank">Google Identity Services</a> — вход через Google.</li>
+      <li><a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Claude API</a> — генерация вопросов для квизов. Данные пользователя не передаются.</li>
+    </ul>
+
+    <h2>5. Права пользователя</h2>
+    <p>Вы можете в любой момент:</p>
+    <ul>
+      <li>Изменить или удалить свой никнейм в настройках профиля.</li>
+      <li>Выйти из Google-аккаунта — это удалит привязку к вашей почте.</li>
+      <li>Удалить приложение — все локальные данные будут удалены с устройства.</li>
+      <li>Запросить удаление ваших данных из Firestore, написав на почту ниже.</li>
+    </ul>
+
+    <h2>6. Данные детей</h2>
+    <p>
+      Приложение не предназначено для детей до 13 лет. Мы не собираем намеренно
+      данные пользователей младше 13 лет. Если вы считаете, что ребёнок передал нам
+      личные данные — свяжитесь с нами, и мы удалим их.
+    </p>
+
+    <h2>7. Изменения политики</h2>
+    <p>
+      Мы можем обновлять данную политику. Актуальная версия всегда доступна по этому адресу.
+      Дата последнего обновления указана в верхней части страницы.
+    </p>
+
+    <h2>8. Контакты</h2>
+    <p>По вопросам конфиденциальности и удаления данных:</p>
+    <div class="badge">
+      <strong>Email:</strong> abakycharov@gmail.com
+    </div>
+
+    <footer>
+      © 2025 MindWreck Quiz · Все права защищены
+    </footer>
+  </div>
+</body>
+</html>
